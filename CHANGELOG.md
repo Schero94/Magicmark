@@ -1,4 +1,10 @@
-## [Unreleased]
+## [4.1.2](https://github.com/Schero94/Magicmark/compare/v4.1.1...v4.1.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** raise runtime dependency floors and ship the 2026-12-01 security fixes ([#33](https://github.com/Schero94/Magicmark/issues/33)) ([cfe351e](https://github.com/Schero94/Magicmark/commit/cfe351e4682bd4bccad48c351b2c1722028d4b83))
+
 
 Release type: patch (`fix(deps)`).
 

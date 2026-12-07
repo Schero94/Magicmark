@@ -1,4 +1,10 @@
-## [Unreleased]
+## [4.1.3](https://github.com/Schero94/Magicmark/compare/v4.1.2...v4.1.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** patch dompurify, tar and minimatch advisories (2026-12-07) ([#35](https://github.com/Schero94/Magicmark/issues/35)) ([b72fd18](https://github.com/Schero94/Magicmark/commit/b72fd18037d7837ba38ae5fab3d19d717a71b6cb))
+
 
 ### Security (development dependencies only, no change to the published package)
 

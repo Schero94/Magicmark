@@ -1,3 +1,23 @@
+## [Unreleased]
+
+### Summary
+
+Checked on Strapi 5.66.0 with Design System 2.5.0: the bookmarks page, the Content Manager toolbar (Bookmarks, Advanced filters) and the homepage widget work as before. On Strapi 5.66 the "Fields could not be loaded" notice in Advanced filters no longer shows a close button that did nothing (Design System 2.5 renders it only for dismissible notices). The published package does not change.
+
+### Action
+
+Nothing is required.
+
+### Changed
+
+* Development and CI build and test against Strapi 5.66.0 (`@strapi/strapi`, `@strapi/typescript-utils`; `@strapi/utils` resolves 5.66.0) and `@strapi/design-system` / `@strapi/icons` 2.5.0, the versions the Strapi 5.66 admin ships. Dependabot and the README name 2.5.x. The peer ranges do not change (`@strapi/strapi` ^5.57.0, Design System ^2.0.0).
+* Development tooling: `@types/react` 18.3.32, eslint-config-prettier 10.2.0, globals 17.15.0, prettier 3.10.2 and typescript-eslint 8.75.0; the lockfile is refreshed within the existing ranges.
+* README and docs name Strapi 5.66.0 as the acceptance host.
+
+### Removed
+
+* Four development-only overrides whose reason is gone: `"zod@4.4.3"` (every `@strapi/*` package pins zod 4.6.7 since 5.64.0), `"@strapi/data-transfer": { "ws" }` (5.66.0 pins ws 8.23.0), `"@strapi/content-manager": { "dompurify" }` (5.66.0 pins dompurify 3.5.0) and `"@microsoft/api-extractor": { "minimatch" }` (api-extractor 7.61.0 depends on minimatch ~11.0.9 and resolves 11.0.12). The test for zod GHSA-mrhx-c7xc-m3w5 now checks the lockfile only. The `tar`, `glob`, `rimraf` and the other `minimatch` overrides stay, because Strapi 5.66.0, nodemon and `@vue/language-core` still pin the affected versions. `npm audit` reports the same findings before and after (0 in production dependencies).
+
 ## [4.1.3](https://github.com/Schero94/Magicmark/compare/v4.1.2...v4.1.3) (2026-12-07)
 
 

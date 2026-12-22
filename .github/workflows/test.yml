@@ -38,6 +38,8 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
           cache: npm
+      - name: Use npm 11 (the lockfile is written by npm 11)
+        run: npm install --global npm@11 --no-audit --no-fund
 
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
@@ -112,6 +114,8 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - name: Use npm 11 (the lockfile is written by npm 11)
+        run: npm install --global npm@11 --no-audit --no-fund
 
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
@@ -142,6 +146,8 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - name: Use npm 11 (the lockfile is written by npm 11)
+        run: npm install --global npm@11 --no-audit --no-fund
 
       - name: Install dependencies
         run: npm ci --legacy-peer-deps

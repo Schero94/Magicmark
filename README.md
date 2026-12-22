@@ -379,7 +379,7 @@ restarts crashed workers).
 
 | Magic Mark | Strapi              | Node.js                                 | Notes                                                                                                                        |
 | ---------- | ------------------- | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 4.x        | 5.57.0 or newer 5.x | 22.22.2 or newer 22.x, 24.15.0 or newer | Free. Acceptance host: Strapi 5.66.0 on SQLite (Postgres 16 on 5.63.0). 3.x data and permissions migrate on the first start. |
+| 4.x        | 5.57.0 or newer 5.x | 22.22.2 or newer 22.x, 24.15.0 or newer | Free. Acceptance host: Strapi 5.67.0 on SQLite (Postgres 16 on 5.63.0). 3.x data and permissions migrate on the first start. |
 | 3.x        | 5.x                 | 22                                      | Contained the license system. No longer maintained.                                                                          |
 
 Install with npm, yarn 1 or pnpm. The plugin's peers match what a new Strapi 5 app already has:
@@ -389,7 +389,7 @@ because a Strapi app gets them through `@strapi/admin`. Installing the plugin in
 5.61 app with npm 11, yarn 1.22 or pnpm prints no warning caused by the plugin.
 
 The plugin develops against the `@strapi/design-system` and `@strapi/icons` minor that the
-Strapi baseline's admin ships (2.5.x for Strapi 5.66). Dependabot does not propose newer minors
+Strapi baseline's admin ships (2.6.x for Strapi 5.67). Dependabot does not propose newer minors
 of these two packages; they are raised by hand with each Strapi baseline bump.
 
 ### Compatibility canary

@@ -2,7 +2,7 @@
 
 ### Summary
 
-Checked on Strapi 5.66.0 with Design System 2.5.0: the bookmarks page, the Content Manager toolbar (Bookmarks, Advanced filters) and the homepage widget work as before. On Strapi 5.66 the "Fields could not be loaded" notice in Advanced filters no longer shows a close button that did nothing (Design System 2.5 renders it only for dismissible notices). The published package does not change.
+The automated tests also pass on Strapi 5.67.0 with Design System 2.6.0. Checked in the browser on Strapi 5.66.0 with Design System 2.5.0: the bookmarks page, the Content Manager toolbar (Bookmarks, Advanced filters) and the homepage widget work as before. On Strapi 5.66 the "Fields could not be loaded" notice in Advanced filters no longer shows a close button that did nothing (Design System 2.5 renders it only for dismissible notices). The published package does not change.
 
 ### Action
 
@@ -10,9 +10,10 @@ Nothing is required.
 
 ### Changed
 
+* Development and CI run on Strapi 5.67.0 (`@strapi/strapi`, `@strapi/typescript-utils`) and `@strapi/design-system`/`@strapi/icons` 2.6.0, the versions the Strapi 5.67 admin ships. Among the components, Design System 2.6 only changes the global focus outline, which now skips elements with `data-slot`; the plugin has none. Peer ranges are unchanged.
 * Development and CI build and test against Strapi 5.66.0 (`@strapi/strapi`, `@strapi/typescript-utils`; `@strapi/utils` resolves 5.66.0) and `@strapi/design-system` / `@strapi/icons` 2.5.0, the versions the Strapi 5.66 admin ships. Dependabot and the README name 2.5.x. The peer ranges do not change (`@strapi/strapi` ^5.57.0, Design System ^2.0.0).
 * Development tooling: `@types/react` 18.3.32, eslint-config-prettier 10.2.0, globals 17.15.0, prettier 3.10.2 and typescript-eslint 8.75.0; the lockfile is refreshed within the existing ranges.
-* README and docs name Strapi 5.66.0 as the acceptance host.
+* README and docs name Strapi 5.67.0 as the acceptance host.
 
 ### Removed
 

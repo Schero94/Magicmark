@@ -1,12 +1,16 @@
-## [Unreleased]
+## [4.1.4](https://github.com/Schero94/Magicmark/compare/v4.1.3...v4.1.4) (2026-12-28)
 
-### Summary
+### What's in this release
 
 This release is tested on Strapi 5.68.0 with Design System 2.7.0. The plugin code is the same as in the previous release; it now requires `qs` 6.17.2 or newer.
 
-### Action
+### Do I need to do anything?
 
 Nothing is required for the plugin. Strapi 5.68.0 itself contains security fixes, so updating Strapi is recommended.
+
+### Bug Fixes
+
+* **compat:** support Strapi 5.68 and update dependencies ([#50](https://github.com/Schero94/Magicmark/issues/50)) ([473fe57](https://github.com/Schero94/Magicmark/commit/473fe570f8c92eafbbbec35fcc61d5e5066b3a46))
 
 ### Changed
 
